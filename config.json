@@ -1,0 +1,23 @@
+{
+  "source": {
+    "type": "eventkit",
+    "calendar_filters": {
+      "source_types": ["Exchange"],
+      "calendar_titles": []
+    }
+  },
+  "destination": {
+    "type": "apple",
+    "calendar_name": "Exchanger Mirror (iCloud)",
+    "preferred_source_types": ["CalDAV", "Local"],
+    "preferred_source_titles": ["iCloud"]
+  },
+  "sync": {
+    "lookback_days": 30,
+    "lookahead_days": 365,
+    "delete_orphans": false
+  },
+  "runtime": {
+    "poll_interval_seconds": 300
+  }
+}
